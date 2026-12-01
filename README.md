@@ -27,5 +27,5 @@ skill/        SKILL.md + references (written last)
 6. [~] Skill: **draft written** (`skill/SKILL.md` + `skill/references/`), **not yet tested**; test prompts in `skill/evals/test-prompts.md`
    - [x] Ran the 6 test prompts with and without the skill (`skill/evals/results-2026-12-01.md`); 4 fixes applied; rerun pending
    - [x] US thresholds filled from the Access Board's ADA and PROWAG text (`cases/us-ada-prowag-access.md`); sections not yet read are listed there
-   - [ ] Re-run tests 4 and 5 against the new US values
+   - [x] Re-ran all 6 tests against the new US values: 6 of 6 pass; 4 small fixes applied after, **not yet re-tested** (`skill/evals/results-2026-12-01.md`)
    - [ ] Read Vienna and LTA documents
