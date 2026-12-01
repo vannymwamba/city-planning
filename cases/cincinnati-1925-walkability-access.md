@@ -54,7 +54,7 @@ The plan treats walking mainly as **a distance standard and a downtown traffic p
 5. **Give pedestrians designated, protected crossing points** instead of banning crossing (PDF p.053).
 6. **Measure transit access in walking time, not only residents served.** The plan counts population served (Ch. VII), not time to the station.
 
-## Why this matters for Urban Hikers / BLINK
+## Why this matters for Urban Hikers
 - The 1925 plan is a good historical source for **why Cincinnati's hillside neighborhoods rely on public stairs and long blocks**, which is exactly where guided walks meet accessibility barriers.
 - The absence of ability-based access is a clear, citable reason that barriers exist today, which could support the accessibility outreach thread with Dee (no data from this plan about specific current barriers).
 
