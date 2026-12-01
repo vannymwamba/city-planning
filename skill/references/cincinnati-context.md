@@ -14,6 +14,9 @@ Source: `sources/cincinnati-1925/full-text.txt` (OCR of the scan; check quotes a
 2. Do not assume a mapped street is walkable: some are "paper" streets or very steep. Verify on the ground.
 3. When explaining why a barrier exists, you can cite that the original plan framed access as distance and vehicle grades; do **not** claim what the city does today. Current conditions need current sources (not in this repo).
 
+## US text vs the 1925 plan
+Today's US texts set walking slopes by pedestrian ability, not vehicle grade: ADA walking surfaces 1:20 (403.3); PROWAG 1:20 in the public right-of-way, except that a sidewalk may follow the adjacent street grade where the street exceeds 1:20 (R302.4.1). That exception matters on Cincinnati's steep streets: a sidewalk can legitimately be steeper than 1:20 there, which is why a step-free alternate route and rest places still matter. See `cases/us-ada-prowag-access.md` (and note PROWAG's applicability limits).
+
 ## Not yet known
 - Current Cincinnati sidewalk, curb ramp and stair-maintenance standards.
 - What happened to the 1925 plan's proposals (the subway outcome, etc.). Find external sources first.

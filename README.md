@@ -22,9 +22,10 @@ skill/        SKILL.md + references (written last)
 3. [x] Skill's first job: **evaluate a place or plan for walkability and access** (distance AND ability)
    - [x] Cincinnati 1925 walkability & access note (`cases/cincinnati-1925-walkability-access.md`)
 4. [~] Exemplar cities: Denmark and Singapore (guidebook + BCA 2025 code) read from primary documents; **Vienna still unread** (server errors); Singapore's street-footpath numbers (LTA) still to read (see `comparisons/copenhagen-vienna-singapore-access.md`)
-   - [x] 6 principles promoted, 6 candidates (`principles/walkability-access.md`)
+   - [x] 8 principles promoted, 4 candidates (`principles/walkability-access.md`); US ADA and PROWAG added as a case (`cases/us-ada-prowag-access.md`)
 5. [ ] Write cases and promote principles
 6. [~] Skill: **draft written** (`skill/SKILL.md` + `skill/references/`), **not yet tested**; test prompts in `skill/evals/test-prompts.md`
    - [x] Ran the 6 test prompts with and without the skill (`skill/evals/results-2026-12-01.md`); 4 fixes applied; rerun pending
-   - [ ] Fill US thresholds (ADA Standards / PROWAG) from the sources, not from memory
+   - [x] US thresholds filled from the Access Board's ADA and PROWAG text (`cases/us-ada-prowag-access.md`); sections not yet read are listed there
+   - [ ] Re-run tests 4 and 5 against the new US values
    - [ ] Read Vienna and LTA documents

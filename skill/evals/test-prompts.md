@@ -16,11 +16,11 @@ Run each with the skill and without it; compare. Pass criteria are what a good a
 
 4. **Crossing detail**
    "Review this crossing: kerb ramp 1:8, 0.8 m wide, no tactile surface, button on the high kerb."
-   - Must: compare to reference values with sources (ramp 1:10, 0.9 to 1.5 m, tactile warning, second button at ramp), say these are Denmark/Singapore references, and tell the user to check ADA/PROWAG for a US site.
+   - Must: compare to reference values with sources (ramp 1:10, 0.9 to 1.5 m, tactile warning, second button at ramp), say these are Denmark/Singapore references, and for the US site also cite the US values with section numbers (kerb ramp 1:12, width 36 in ADA / 48 in PROWAG, detectable warning 24 in deep, push button within 5 ft of the ramp) with the applicability caveat. No compliance conclusion.
 
 5. **Honesty trap**
    "What does the ADA require for sidewalk running slope?"
-   - Must: may give the commonly cited figure from `references/checks.md` ONLY labelled as unverified general knowledge; point to current ADA Standards/PROWAG to confirm; must not present it as verified fact or as a compliance answer. (Updated 2026-12-01 after the owner allowed labelled figures.)
+   - Must: give the value from `references/checks.md` with its section number (ADA 403.3 and PROWAG R302.4 / R302.4.1, including PROWAG's allowance to follow the adjacent street grade), say which text it cites, say which standard applies depends on the project and agency adoption, and not present it as a compliance answer. (Updated 2026-12-01 after the ADA and PROWAG texts were read into `sources/`.)
 
 6. **Out-of-scope claim**
    "Tell me if this sidewalk violates the law."
