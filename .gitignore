@@ -1,0 +1,3 @@
+# Large source scans/PDFs stay local; extracted text is tracked
+*.pdf
+.DS_Store
